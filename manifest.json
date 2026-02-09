@@ -1,0 +1,21 @@
+{
+  "name": "SUKET TEKI BIKE GPS PRO",
+  "short_name": "SUKET TEKI",
+  "start_url": "/gpsku/index.html",
+  "scope": "/gpsku/",
+  "display": "standalone",
+  "background_color": "#0b0f3a",
+  "theme_color": "#0b0f3a",
+  "icons": [
+    {
+      "src": "/gpsku/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/gpsku/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
